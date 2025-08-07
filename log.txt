@@ -1,0 +1,459 @@
+2025-08-05 16:46:24.435724 - ✅ Script ran successfully.
+2025-08-05 16:46:24.436753 - {'module': None, 'batnum': '20250804080001', 'batch_date': '2025-08-04', 'start_time': '08:00:01 AM', 'end_time': '11:43:49 PM', 'usagetime': datetime.timedelta(seconds=13428), 'status': 'SUCCESS'}
+2025-08-05 16:46:24.437682 - {'module': None, 'batnum': '20250804100002', 'batch_date': '2025-08-04', 'start_time': '10:00:02 AM', 'end_time': '11:43:51 PM', 'usagetime': datetime.timedelta(seconds=6229), 'status': 'SUCCESS'}
+2025-08-05 16:46:24.438412 - {'module': None, 'batnum': '20250804120003', 'batch_date': '2025-08-04', 'start_time': '12:00:03 PM', 'end_time': '11:43:53 PM', 'usagetime': datetime.timedelta(days=-1, seconds=85430), 'status': 'SUCCESS'}
+2025-08-05 16:46:24.440641 - {'module': None, 'batnum': '20250804140004', 'batch_date': '2025-08-04', 'start_time': '02:00:04 PM', 'end_time': '11:43:55 PM', 'usagetime': datetime.timedelta(seconds=35031), 'status': 'SUCCESS'}
+2025-08-05 16:51:33.824896 - ✅ Script ran successfully.
+2025-08-05 16:51:33.825870 - {'module': None, 'batnum': '20250804080001', 'batch_date': '2025-08-04', 'start_time': '08:00:01 AM', 'end_time': '11:43:49 PM', 'usagetime': datetime.timedelta(seconds=13428), 'status': 'SUCCESS'}
+2025-08-05 16:51:33.826583 - {'module': None, 'batnum': '20250804100002', 'batch_date': '2025-08-04', 'start_time': '10:00:02 AM', 'end_time': '11:43:51 PM', 'usagetime': datetime.timedelta(seconds=6229), 'status': 'SUCCESS'}
+2025-08-05 16:51:33.827186 - {'module': None, 'batnum': '20250804120003', 'batch_date': '2025-08-04', 'start_time': '12:00:03 PM', 'end_time': '11:43:53 PM', 'usagetime': datetime.timedelta(days=-1, seconds=85430), 'status': 'SUCCESS'}
+2025-08-05 16:51:33.827692 - {'module': None, 'batnum': '20250804140004', 'batch_date': '2025-08-04', 'start_time': '02:00:04 PM', 'end_time': '11:43:55 PM', 'usagetime': datetime.timedelta(seconds=35031), 'status': 'SUCCESS'}
+2025-08-05 16:51:33.890920 - 📦 Data successfully backed up to MySQL.
+2025-08-05 16:58:44.453055 - ✅ Script ran successfully.
+2025-08-05 16:58:44.470298 - {'module': 'unknown', 'batnum': '20250804080001', 'batch_date': '2025-08-04', 'start_time': '08:00:01 AM', 'end_time': '11:43:49 PM', 'usagetime': datetime.timedelta(seconds=13428), 'status': 'SUCCESS'}
+2025-08-05 16:58:44.471333 - {'module': 'unknown', 'batnum': '20250804100002', 'batch_date': '2025-08-04', 'start_time': '10:00:02 AM', 'end_time': '11:43:51 PM', 'usagetime': datetime.timedelta(seconds=6229), 'status': 'SUCCESS'}
+2025-08-05 16:58:44.472159 - {'module': 'unknown', 'batnum': '20250804120003', 'batch_date': '2025-08-04', 'start_time': '12:00:03 PM', 'end_time': '11:43:53 PM', 'usagetime': datetime.timedelta(days=-1, seconds=85430), 'status': 'SUCCESS'}
+2025-08-05 16:58:44.472784 - {'module': 'unknown', 'batnum': '20250804140004', 'batch_date': '2025-08-04', 'start_time': '02:00:04 PM', 'end_time': '11:43:55 PM', 'usagetime': datetime.timedelta(seconds=35031), 'status': 'SUCCESS'}
+2025-08-05 16:58:44.553586 - 📦 Data successfully backed up to MySQL.
+2025-08-05 17:02:21.798396 - ❌ Exception occurred:
+2025-08-05 17:02:22.035009 - Traceback (most recent call last):
+  File "D:\APB-PROJECTS\fetch-data-project\fetch-data.py", line 46, in fetch_batch_data
+    cursor.execute(query)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\cursor.py", line 416, in execute
+    self._connection.cmd_query(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._stmt_partition["mappable_stmt"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        read_timeout=self._read_timeout,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        write_timeout=self._write_timeout,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\opentelemetry\context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\_decorating.py", line 89, in handle_cnx_method
+    raise err
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\_decorating.py", line 85, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\connection.py", line 984, in cmd_query
+    result = self._handle_result(
+        self._send_cmd(
+    ...<6 lines>...
+        write_timeout,
+    )
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\_decorating.py", line 89, in handle_cnx_method
+    raise err
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\_decorating.py", line 85, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\connection.py", line 745, in _handle_result
+    raise get_exception(packet)
+mysql.connector.errors.ProgrammingError: 1054 (42S22): Unknown column 'a.jobname' in 'field list'
+
+2025-08-05 17:07:02.847188 - ❌ Exception occurred:
+2025-08-05 17:07:02.864869 - Traceback (most recent call last):
+  File "D:\APB-PROJECTS\fetch-data-project\fetch-data.py", line 46, in fetch_batch_data
+    cursor.execute(query)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\cursor.py", line 416, in execute
+    self._connection.cmd_query(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._stmt_partition["mappable_stmt"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        read_timeout=self._read_timeout,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        write_timeout=self._write_timeout,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\opentelemetry\context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\_decorating.py", line 89, in handle_cnx_method
+    raise err
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\_decorating.py", line 85, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\connection.py", line 984, in cmd_query
+    result = self._handle_result(
+        self._send_cmd(
+    ...<6 lines>...
+        write_timeout,
+    )
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\_decorating.py", line 89, in handle_cnx_method
+    raise err
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\_decorating.py", line 85, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\connection.py", line 745, in _handle_result
+    raise get_exception(packet)
+mysql.connector.errors.ProgrammingError: 1054 (42S22): Unknown column 'a.jobname' in 'field list'
+
+2025-08-05 17:07:58.123875 - ✅ Script ran successfully.
+2025-08-05 17:07:58.125293 - {'module': 'unknown', 'batnum': '20250804080001', 'batch_date': '2025-08-04', 'start_time': '08:00:01 AM', 'end_time': '11:43:49 PM', 'usagetime': datetime.timedelta(seconds=13428), 'status': 'SUCCESS'}
+2025-08-05 17:07:58.126237 - {'module': 'unknown', 'batnum': '20250804100002', 'batch_date': '2025-08-04', 'start_time': '10:00:02 AM', 'end_time': '11:43:51 PM', 'usagetime': datetime.timedelta(seconds=6229), 'status': 'SUCCESS'}
+2025-08-05 17:07:58.126660 - {'module': 'unknown', 'batnum': '20250804120003', 'batch_date': '2025-08-04', 'start_time': '12:00:03 PM', 'end_time': '11:43:53 PM', 'usagetime': datetime.timedelta(days=-1, seconds=85430), 'status': 'SUCCESS'}
+2025-08-05 17:07:58.127017 - {'module': 'unknown', 'batnum': '20250804140004', 'batch_date': '2025-08-04', 'start_time': '02:00:04 PM', 'end_time': '11:43:55 PM', 'usagetime': datetime.timedelta(seconds=35031), 'status': 'SUCCESS'}
+2025-08-05 17:07:58.162184 - 📦 Data successfully backed up to MySQL.
+2025-08-06 09:17:05.483967 - ❌ Exception occurred:
+2025-08-06 09:17:05.756315 - Traceback (most recent call last):
+  File "D:\APB-PROJECTS\fetch-data-project\fetch-data.py", line 47, in fetch_batch_data
+    cursor.execute(query)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\cursor.py", line 416, in execute
+    self._connection.cmd_query(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._stmt_partition["mappable_stmt"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        read_timeout=self._read_timeout,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        write_timeout=self._write_timeout,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\opentelemetry\context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\_decorating.py", line 89, in handle_cnx_method
+    raise err
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\_decorating.py", line 85, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\connection.py", line 984, in cmd_query
+    result = self._handle_result(
+        self._send_cmd(
+    ...<6 lines>...
+        write_timeout,
+    )
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\_decorating.py", line 89, in handle_cnx_method
+    raise err
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\_decorating.py", line 85, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\connection.py", line 745, in _handle_result
+    raise get_exception(packet)
+mysql.connector.errors.ProgrammingError: 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '.batnum,
+            DATE_FORMAT(a.batnum, '%Y-%m-%d') AS batch_date,
+       ...' at line 11
+
+2025-08-06 09:18:07.533303 - ❌ Exception occurred:
+2025-08-06 09:18:07.552594 - Traceback (most recent call last):
+  File "D:\APB-PROJECTS\fetch-data-project\fetch-data.py", line 47, in fetch_batch_data
+    cursor.execute(query)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\cursor.py", line 416, in execute
+    self._connection.cmd_query(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._stmt_partition["mappable_stmt"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        read_timeout=self._read_timeout,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        write_timeout=self._write_timeout,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\opentelemetry\context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\_decorating.py", line 89, in handle_cnx_method
+    raise err
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\_decorating.py", line 85, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\connection.py", line 984, in cmd_query
+    result = self._handle_result(
+        self._send_cmd(
+    ...<6 lines>...
+        write_timeout,
+    )
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\_decorating.py", line 89, in handle_cnx_method
+    raise err
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\_decorating.py", line 85, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\connection.py", line 745, in _handle_result
+    raise get_exception(packet)
+mysql.connector.errors.ProgrammingError: 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '.batnum,
+            DATE_FORMAT(a.batnum, '%Y-%m-%d') AS batch_date,
+       ...' at line 11
+
+2025-08-06 09:26:09.419317 - ❌ Exception occurred:
+2025-08-06 09:26:09.430827 - Traceback (most recent call last):
+  File "D:\APB-PROJECTS\fetch-data-project\fetch-data.py", line 48, in fetch_batch_data
+    cursor.execute(query)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\cursor.py", line 416, in execute
+    self._connection.cmd_query(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._stmt_partition["mappable_stmt"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        read_timeout=self._read_timeout,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        write_timeout=self._write_timeout,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\opentelemetry\context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\_decorating.py", line 89, in handle_cnx_method
+    raise err
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\_decorating.py", line 85, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\connection.py", line 984, in cmd_query
+    result = self._handle_result(
+        self._send_cmd(
+    ...<6 lines>...
+        write_timeout,
+    )
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\_decorating.py", line 89, in handle_cnx_method
+    raise err
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\_decorating.py", line 85, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\connection.py", line 745, in _handle_result
+    raise get_exception(packet)
+mysql.connector.errors.ProgrammingError: 1054 (42S22): Unknown column 'a.groupname' in 'field list'
+
+2025-08-06 09:30:07.072426 - ❌ Exception occurred:
+2025-08-06 09:30:07.088788 - Traceback (most recent call last):
+  File "D:\APB-PROJECTS\fetch-data-project\fetch-data.py", line 50, in fetch_batch_data
+    cursor.execute(query)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\cursor.py", line 416, in execute
+    self._connection.cmd_query(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._stmt_partition["mappable_stmt"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        read_timeout=self._read_timeout,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        write_timeout=self._write_timeout,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\opentelemetry\context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\_decorating.py", line 89, in handle_cnx_method
+    raise err
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\_decorating.py", line 85, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\connection.py", line 984, in cmd_query
+    result = self._handle_result(
+        self._send_cmd(
+    ...<6 lines>...
+        write_timeout,
+    )
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\_decorating.py", line 89, in handle_cnx_method
+    raise err
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\_decorating.py", line 85, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\connection.py", line 745, in _handle_result
+    raise get_exception(packet)
+mysql.connector.errors.ProgrammingError: 1054 (42S22): Unknown column 'a.groupname' in 'field list'
+
+2025-08-06 09:37:39.605982 - ❌ Exception occurred:
+2025-08-06 09:37:39.623508 - Traceback (most recent call last):
+  File "D:\APB-PROJECTS\fetch-data-project\fetch-data.py", line 52, in fetch_batch_data
+    cursor.execute(query)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\cursor.py", line 416, in execute
+    self._connection.cmd_query(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._stmt_partition["mappable_stmt"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        read_timeout=self._read_timeout,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        write_timeout=self._write_timeout,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\opentelemetry\context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\_decorating.py", line 89, in handle_cnx_method
+    raise err
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\_decorating.py", line 85, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\connection.py", line 984, in cmd_query
+    result = self._handle_result(
+        self._send_cmd(
+    ...<6 lines>...
+        write_timeout,
+    )
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\_decorating.py", line 89, in handle_cnx_method
+    raise err
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\_decorating.py", line 85, in handle_cnx_method
+    return cnx_method(cnx, *args, **kwargs)
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\connection.py", line 745, in _handle_result
+    raise get_exception(packet)
+mysql.connector.errors.ProgrammingError: 1054 (42S22): Unknown column 'a.jobname' in 'field list'
+
+2025-08-06 09:43:07.610739 - ✅ Script ran successfully.
+2025-08-06 09:43:07.617620 - 📦 Data successfully backed up to MySQL.
+2025-08-06 09:48:02.171246 - ✅ Script ran successfully.
+2025-08-06 09:48:02.176609 - 📦 Data successfully backed up to MySQL.
+2025-08-06 09:54:44.060728 - ⚠️ No batch data found for today.!
+2025-08-06 09:55:57.518518 - ✅ Script ran successfully.
+2025-08-06 09:55:57.520323 - {'module': 'unknown', 'batnum': '20250804080001', 'batch_date': datetime.date(2025, 8, 6), 'start_time': '20250804234349', 'end_time': '20250804234349', 'usagetime': datetime.timedelta(0), 'status': 'SUCCESS'}
+2025-08-06 09:55:57.521299 - {'module': 'unknown', 'batnum': '20250804100002', 'batch_date': datetime.date(2025, 8, 6), 'start_time': '20250804234351', 'end_time': '20250804234351', 'usagetime': datetime.timedelta(0), 'status': 'SUCCESS'}
+2025-08-06 09:55:57.523133 - {'module': 'unknown', 'batnum': '20250804120003', 'batch_date': datetime.date(2025, 8, 6), 'start_time': '20250804234353', 'end_time': '20250804234353', 'usagetime': datetime.timedelta(0), 'status': 'SUCCESS'}
+2025-08-06 09:55:57.523794 - {'module': 'unknown', 'batnum': '20250804140004', 'batch_date': datetime.date(2025, 8, 6), 'start_time': '20250804234355', 'end_time': '20250804234355', 'usagetime': datetime.timedelta(0), 'status': 'SUCCESS'}
+2025-08-06 09:55:57.568790 - 📦 Data successfully backed up to MySQL.
+2025-08-06 09:57:00.860629 - ✅ Script ran successfully.
+2025-08-06 09:57:00.861648 - {'module': 'core', 'batnum': '20250805002654', 'batch_date': datetime.date(2025, 8, 6), 'start_time': '20250805001038', 'end_time': '20250805080648', 'usagetime': datetime.timedelta(seconds=28570), 'status': 'SUCCESS'}
+2025-08-06 09:57:00.862417 - {'module': 'stp', 'batnum': '20250805002659', 'batch_date': datetime.date(2025, 8, 6), 'start_time': '20250805001043', 'end_time': '20250805075824', 'usagetime': datetime.timedelta(seconds=28061), 'status': 'SUCCESS'}
+2025-08-06 09:57:00.863092 - {'module': 'aml', 'batnum': '20250805002703', 'batch_date': datetime.date(2025, 8, 6), 'start_time': '20250805001047', 'end_time': '20250805002221', 'usagetime': datetime.timedelta(seconds=694), 'status': 'SUCCESS'}
+2025-08-06 09:57:00.863667 - {'module': 'report', 'batnum': '20250805003414', 'batch_date': datetime.date(2025, 8, 6), 'start_time': '20250805001758', 'end_time': '20250805093315', 'usagetime': datetime.timedelta(seconds=33317), 'status': 'SUCCESS'}
+2025-08-06 09:57:00.921589 - 📦 Data successfully backed up to MySQL.
+2025-08-06 10:20:32.920433 - ✅ Script ran successfully.
+2025-08-06 10:20:32.939274 - {'module': 'core', 'batnum': '20250805002654', 'batch_date': datetime.date(2025, 8, 6), 'start_time': '20250805001038', 'end_time': '20250805080648', 'usagetime': datetime.timedelta(seconds=28570), 'status': 'SUCCESS'}
+2025-08-06 10:20:32.940129 - {'module': 'stp', 'batnum': '20250805002659', 'batch_date': datetime.date(2025, 8, 6), 'start_time': '20250805001043', 'end_time': '20250805075824', 'usagetime': datetime.timedelta(seconds=28061), 'status': 'SUCCESS'}
+2025-08-06 10:20:32.940763 - {'module': 'aml', 'batnum': '20250805002703', 'batch_date': datetime.date(2025, 8, 6), 'start_time': '20250805001047', 'end_time': '20250805002221', 'usagetime': datetime.timedelta(seconds=694), 'status': 'SUCCESS'}
+2025-08-06 10:20:32.941471 - {'module': 'report', 'batnum': '20250805003414', 'batch_date': datetime.date(2025, 8, 6), 'start_time': '20250805001758', 'end_time': '20250805093315', 'usagetime': datetime.timedelta(seconds=33317), 'status': 'SUCCESS'}
+2025-08-06 10:20:33.196101 - 📦 Data successfully backed up to MySQL.
+2025-08-06 13:36:52.240072 - ✅ Script ran successfully.
+2025-08-06 13:36:52.241816 - {'module': 'core', 'batnum': '20250805002654', 'batch_date': datetime.date(2025, 8, 6), 'start_time': '20250805001038', 'end_time': '20250805080648', 'usagetime': datetime.timedelta(seconds=28570), 'status': 'SUCCESS'}
+2025-08-06 13:36:52.242231 - {'module': 'stp', 'batnum': '20250805002659', 'batch_date': datetime.date(2025, 8, 6), 'start_time': '20250805001043', 'end_time': '20250805075824', 'usagetime': datetime.timedelta(seconds=28061), 'status': 'SUCCESS'}
+2025-08-06 13:36:52.242606 - {'module': 'aml', 'batnum': '20250805002703', 'batch_date': datetime.date(2025, 8, 6), 'start_time': '20250805001047', 'end_time': '20250805002221', 'usagetime': datetime.timedelta(seconds=694), 'status': 'SUCCESS'}
+2025-08-06 13:36:52.243014 - {'module': 'report', 'batnum': '20250805003414', 'batch_date': datetime.date(2025, 8, 6), 'start_time': '20250805001758', 'end_time': '20250805093315', 'usagetime': datetime.timedelta(seconds=33317), 'status': 'SUCCESS'}
+2025-08-06 13:36:52.299390 - 📦 Data successfully backed up to MySQL.
+2025-08-06 13:40:09.503719 - ✅ Script ran successfully.
+2025-08-06 13:40:09.504719 - {'module': 'core', 'batnum': '20250805002654', 'batch_date': datetime.date(2025, 8, 6), 'start_time': '20250805001038', 'end_time': '20250805080648', 'usagetime': datetime.timedelta(seconds=28570), 'status': 'SUCCESS'}
+2025-08-06 13:40:09.506505 - {'module': 'stp', 'batnum': '20250805002659', 'batch_date': datetime.date(2025, 8, 6), 'start_time': '20250805001043', 'end_time': '20250805075824', 'usagetime': datetime.timedelta(seconds=28061), 'status': 'SUCCESS'}
+2025-08-06 13:40:09.506893 - {'module': 'aml', 'batnum': '20250805002703', 'batch_date': datetime.date(2025, 8, 6), 'start_time': '20250805001047', 'end_time': '20250805002221', 'usagetime': datetime.timedelta(seconds=694), 'status': 'SUCCESS'}
+2025-08-06 13:40:09.507255 - {'module': 'report', 'batnum': '20250805003414', 'batch_date': datetime.date(2025, 8, 6), 'start_time': '20250805001758', 'end_time': '20250805093315', 'usagetime': datetime.timedelta(seconds=33317), 'status': 'SUCCESS'}
+2025-08-06 13:40:09.546184 - 📦 Data successfully backed up to MySQL.
+2025-08-06 13:44:31.815367 - ⚠️ No batch data found for today.!
+2025-08-06 13:45:22.571540 - ✅ Script ran successfully.
+2025-08-06 13:45:22.572068 - {'module': 'aml', 'batnum': '20250805224736', 'batch_date': '20250805', 'start_time': '10:47:36 PM', 'end_time': '10:38:22 PM', 'usagetime': datetime.timedelta(days=-1, seconds=85846), 'status': 'SUCCESS'}
+2025-08-06 13:45:22.572566 - {'module': 'core', 'batnum': '20250805224736', 'batch_date': '20250805', 'start_time': '10:47:36 PM', 'end_time': '12:53:12 AM', 'usagetime': datetime.timedelta(seconds=7536), 'status': 'SUCCESS'}
+2025-08-06 13:45:22.573054 - {'module': 'report', 'batnum': '20250805224736', 'batch_date': '20250805', 'start_time': '10:47:36 PM', 'end_time': '12:00:00 AM', 'usagetime': datetime.timedelta(days=-35, seconds=3601), 'status': 'STARTED'}
+2025-08-06 13:45:22.573522 - {'module': 'stp', 'batnum': '20250805224736', 'batch_date': '20250805', 'start_time': '10:47:36 PM', 'end_time': '01:15:55 AM', 'usagetime': datetime.timedelta(seconds=8899), 'status': 'SUCCESS'}
+2025-08-06 13:45:22.573976 - {'module': 'unknown', 'batnum': '20250805180006', 'batch_date': '20250805', 'start_time': '06:00:06 PM', 'end_time': '11:44:05 PM', 'usagetime': datetime.timedelta(seconds=20639), 'status': 'SUCCESS'}
+2025-08-06 13:45:22.574403 - {'module': 'unknown', 'batnum': '20250805160005', 'batch_date': '20250805', 'start_time': '04:00:05 PM', 'end_time': '11:44:03 PM', 'usagetime': datetime.timedelta(seconds=27838), 'status': 'SUCCESS'}
+2025-08-06 13:45:22.574937 - {'module': 'unknown', 'batnum': '20250805140004', 'batch_date': '20250805', 'start_time': '02:00:04 PM', 'end_time': '11:44:00 PM', 'usagetime': datetime.timedelta(seconds=35036), 'status': 'SUCCESS'}
+2025-08-06 13:45:22.575573 - {'module': 'unknown', 'batnum': '20250805120003', 'batch_date': '20250805', 'start_time': '12:00:03 PM', 'end_time': '11:43:58 PM', 'usagetime': datetime.timedelta(seconds=42235), 'status': 'SUCCESS'}
+2025-08-06 13:45:22.576230 - {'module': 'unknown', 'batnum': '20250805100002', 'batch_date': '20250805', 'start_time': '10:00:02 AM', 'end_time': '11:43:55 PM', 'usagetime': datetime.timedelta(seconds=49433), 'status': 'SUCCESS'}
+2025-08-06 13:45:22.576782 - {'module': 'unknown', 'batnum': '20250805080001', 'batch_date': '20250805', 'start_time': '08:00:01 AM', 'end_time': '11:43:52 PM', 'usagetime': datetime.timedelta(seconds=56631), 'status': 'SUCCESS'}
+2025-08-06 13:45:22.639489 - 📦 Data successfully backed up to MySQL.
+2025-08-06 13:45:55.645982 - ✅ Script ran successfully.
+2025-08-06 13:45:55.646408 - {'module': 'aml', 'batnum': '20250805224736', 'batch_date': '20250805', 'start_time': '10:47:36 PM', 'end_time': '10:38:22 PM', 'usagetime': datetime.timedelta(days=-1, seconds=85846), 'status': 'SUCCESS'}
+2025-08-06 13:45:55.646813 - {'module': 'core', 'batnum': '20250805224736', 'batch_date': '20250805', 'start_time': '10:47:36 PM', 'end_time': '12:53:12 AM', 'usagetime': datetime.timedelta(seconds=7536), 'status': 'SUCCESS'}
+2025-08-06 13:45:55.647195 - {'module': 'report', 'batnum': '20250805224736', 'batch_date': '20250805', 'start_time': '10:47:36 PM', 'end_time': '12:00:00 AM', 'usagetime': datetime.timedelta(days=-35, seconds=3601), 'status': 'STARTED'}
+2025-08-06 13:45:55.647935 - {'module': 'stp', 'batnum': '20250805224736', 'batch_date': '20250805', 'start_time': '10:47:36 PM', 'end_time': '01:15:55 AM', 'usagetime': datetime.timedelta(seconds=8899), 'status': 'SUCCESS'}
+2025-08-06 13:45:55.648627 - {'module': 'unknown', 'batnum': '20250805180006', 'batch_date': '20250805', 'start_time': '06:00:06 PM', 'end_time': '11:44:05 PM', 'usagetime': datetime.timedelta(seconds=20639), 'status': 'SUCCESS'}
+2025-08-06 13:45:55.649514 - {'module': 'unknown', 'batnum': '20250805160005', 'batch_date': '20250805', 'start_time': '04:00:05 PM', 'end_time': '11:44:03 PM', 'usagetime': datetime.timedelta(seconds=27838), 'status': 'SUCCESS'}
+2025-08-06 13:45:55.650138 - {'module': 'unknown', 'batnum': '20250805140004', 'batch_date': '20250805', 'start_time': '02:00:04 PM', 'end_time': '11:44:00 PM', 'usagetime': datetime.timedelta(seconds=35036), 'status': 'SUCCESS'}
+2025-08-06 13:45:55.650632 - {'module': 'unknown', 'batnum': '20250805120003', 'batch_date': '20250805', 'start_time': '12:00:03 PM', 'end_time': '11:43:58 PM', 'usagetime': datetime.timedelta(seconds=42235), 'status': 'SUCCESS'}
+2025-08-06 13:45:55.651040 - {'module': 'unknown', 'batnum': '20250805100002', 'batch_date': '20250805', 'start_time': '10:00:02 AM', 'end_time': '11:43:55 PM', 'usagetime': datetime.timedelta(seconds=49433), 'status': 'SUCCESS'}
+2025-08-06 13:45:55.651432 - {'module': 'unknown', 'batnum': '20250805080001', 'batch_date': '20250805', 'start_time': '08:00:01 AM', 'end_time': '11:43:52 PM', 'usagetime': datetime.timedelta(seconds=56631), 'status': 'SUCCESS'}
+2025-08-06 13:45:55.712654 - 📦 Data successfully backed up to MySQL.
+2025-08-06 13:48:38.117317 - ❌ Exception occurred:
+2025-08-06 13:48:38.316771 - Traceback (most recent call last):
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\network.py", line 795, in open_connection
+    self.sock.connect(sockaddr)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+TimeoutError: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\APB-PROJECTS\fetch-data-project\fetch-data.py", line 11, in fetch_batch_data
+    conn = mysql.connector.connect(
+        host="10.151.146.164",
+    ...<2 lines>...
+        database="jgp"
+    )
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\pooling.py", line 323, in connect
+    return MySQLConnection(*args, **kwargs)
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\connection.py", line 185, in __init__
+    self.connect(**kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\abstracts.py", line 1604, in connect
+    self._open_connection()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\connection.py", line 411, in _open_connection
+    raise err
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\connection.py", line 382, in _open_connection
+    self._socket.open_connection()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\network.py", line 797, in open_connection
+    raise ConnectionTimeoutError(
+    ...<6 lines>...
+    ) from err
+mysql.connector.errors.ConnectionTimeoutError: 2003: Can't connect to MySQL server on '10.151.146.164:3306' (Errno 10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond)
+
+2025-08-06 16:17:49.054900 - ❌ Exception occurred:
+2025-08-06 16:17:49.640106 - Traceback (most recent call last):
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\network.py", line 795, in open_connection
+    self.sock.connect(sockaddr)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+TimeoutError: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\APB-PROJECTS\fetch-data-project\fetch-data.py", line 11, in fetch_batch_data
+    conn = mysql.connector.connect(
+        host="10.151.146.164",
+    ...<2 lines>...
+        database="jgp"
+    )
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\pooling.py", line 323, in connect
+    return MySQLConnection(*args, **kwargs)
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\connection.py", line 185, in __init__
+    self.connect(**kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\abstracts.py", line 1604, in connect
+    self._open_connection()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\connection.py", line 411, in _open_connection
+    raise err
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\connection.py", line 382, in _open_connection
+    self._socket.open_connection()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\network.py", line 797, in open_connection
+    raise ConnectionTimeoutError(
+    ...<6 lines>...
+    ) from err
+mysql.connector.errors.ConnectionTimeoutError: 2003: Can't connect to MySQL server on '10.151.146.164:3306' (Errno 10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond)
+
+2025-08-07 00:00:23.818454 - ❌ Exception occurred:
+2025-08-07 00:00:23.995443 - Traceback (most recent call last):
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\network.py", line 795, in open_connection
+    self.sock.connect(sockaddr)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+TimeoutError: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\APB-PROJECTS\fetch-data-project\fetch-data.py", line 11, in fetch_batch_data
+    conn = mysql.connector.connect(
+        host="10.151.146.164",
+    ...<2 lines>...
+        database="jgp"
+    )
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\pooling.py", line 323, in connect
+    return MySQLConnection(*args, **kwargs)
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\connection.py", line 185, in __init__
+    self.connect(**kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\abstracts.py", line 1604, in connect
+    self._open_connection()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\connection.py", line 411, in _open_connection
+    raise err
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\connection.py", line 382, in _open_connection
+    self._socket.open_connection()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Nitro AN 515-43\AppData\Roaming\Python\Python313\site-packages\mysql\connector\network.py", line 797, in open_connection
+    raise ConnectionTimeoutError(
+    ...<6 lines>...
+    ) from err
+mysql.connector.errors.ConnectionTimeoutError: 2003: Can't connect to MySQL server on '10.151.146.164:3306' (Errno 10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond)
+
+2025-08-07 14:57:38,498 - package: mysql.connector.plugins
+2025-08-07 14:57:38,516 - plugin_name: mysql_native_password
+2025-08-07 14:57:38,520 - AUTHENTICATION_PLUGIN_CLASS: MySQLNativePasswordAuthPlugin
+2025-08-07 14:57:38,556 - \u2705 Script ran successfully.
+2025-08-07 14:57:38,557 - \U0001f4e6 Data successfully backed up to MySQL.
+2025-08-07 15:00:23,261 - package: mysql.connector.plugins
+2025-08-07 15:00:23,261 - plugin_name: mysql_native_password
+2025-08-07 15:00:23,263 - AUTHENTICATION_PLUGIN_CLASS: MySQLNativePasswordAuthPlugin
+2025-08-07 15:00:23,324 - \u2705 Script ran successfully.
+2025-08-07 15:00:23,325 - \U0001f4e6 Data successfully backed up to MySQL.
+2025-08-07 15:00:32,808 - package: mysql.connector.plugins
+2025-08-07 15:00:32,809 - plugin_name: mysql_native_password
+2025-08-07 15:00:32,811 - AUTHENTICATION_PLUGIN_CLASS: MySQLNativePasswordAuthPlugin
+2025-08-07 15:00:32,843 - \u2705 Script ran successfully.
+2025-08-07 15:00:32,843 - \U0001f4e6 Data successfully backed up to MySQL.
